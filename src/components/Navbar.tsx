@@ -69,12 +69,12 @@ export default function Navbar({ currentPath, navigate }: NavbarProps) {
 
   return (
     <header className="fixed top-[calc(env(safe-area-inset-top,0px)+0.75rem)] inset-x-0 z-50 flex justify-center px-3 sm:px-4 pointer-events-none">
-      <nav className="pointer-events-auto bg-[#F4F1EA]/95 backdrop-blur-md border-2 border-[#12110F] shadow-[4px_4px_0px_#12110F] rounded-full px-3.5 sm:px-4 md:px-6 py-2 sm:py-2.5 flex items-center justify-between gap-3 sm:gap-4 md:gap-8 max-w-5xl w-full">
+      <nav className="pointer-events-auto bg-[#F4F1EA]/95 backdrop-blur-md border-2 border-[#12110F] shadow-[4px_4px_0px_#12110F] rounded-full px-4 sm:px-5 md:px-6 py-2 flex items-center justify-between gap-3 sm:gap-4 md:gap-6 max-w-5xl w-full">
         {/* Brand Logo */}
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, '#home')}
-          className="flex items-center gap-2 sm:gap-2.5 group cursor-pointer min-h-[44px] py-0.5 shrink-0"
+          className="flex items-center group cursor-pointer min-h-[44px] py-0.5 shrink-0"
           data-cursor="pointer"
           aria-label="D. Hari Prasath — Home"
         >
@@ -83,18 +83,15 @@ export default function Navbar({ currentPath, navigate }: NavbarProps) {
             <img
               src="/logo-mark.png"
               alt="DHP logo"
-              width={66}
-              height={36}
-              className="h-8 sm:h-9 w-auto object-contain group-hover:scale-105 group-hover:-rotate-2 transition-transform"
+              width={74}
+              height={40}
+              className="h-9 sm:h-10 w-auto object-contain group-hover:scale-105 group-hover:-rotate-2 transition-transform"
             />
           </picture>
-          <span className="font-display font-extrabold text-sm sm:text-base md:text-[17px] text-[#12110F] tracking-tight whitespace-nowrap hidden sm:inline">
-            D. Hari Prasath
-          </span>
         </a>
 
         {/* Desktop Nav Items */}
-        <ul className="hidden lg:flex items-center gap-1.5 md:gap-2">
+        <ul className="hidden lg:flex items-center gap-1 xl:gap-2">
           {NAV_ITEMS.map((item) => {
             const isResume = item.href === '/resume';
             const isActive = isResume ? currentPath === '/resume' : activeSection === item.href.substring(1);
@@ -138,11 +135,11 @@ export default function Navbar({ currentPath, navigate }: NavbarProps) {
         </ul>
 
         {/* Header Right Action Group */}
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 shrink-0">
           <a
             href="#contact"
             onClick={(e) => handleLinkClick(e, '#contact')}
-            className="neo-btn inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 sm:py-2 rounded-full bg-[#12110F] text-white hover:bg-[#FFD84D] hover:text-[#12110F] font-display font-bold text-xs sm:text-sm cursor-pointer min-h-[40px]"
+            className="neo-btn inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-full bg-[#12110F] text-white hover:bg-[#FFD84D] hover:text-[#12110F] font-display font-bold text-xs sm:text-sm cursor-pointer min-h-[40px] whitespace-nowrap shrink-0"
             data-cursor="pointer"
           >
             <span>Hire me</span>
