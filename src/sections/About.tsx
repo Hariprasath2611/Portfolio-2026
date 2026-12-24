@@ -129,7 +129,7 @@ export default function About() {
                 </span>
               </div>
               <p className="font-sans text-xs text-[#12110F]/85 leading-relaxed">
-                Full-Stack Intern at Kotrelex & Code Alfa shipping real user features and backend integrations.
+                Former Full-Stack Intern at Kotrelex & Code Alfa, having shipped real user features and backend integrations.
               </p>
             </div>
 

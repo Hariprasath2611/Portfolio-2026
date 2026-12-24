@@ -74,14 +74,22 @@ export default function Navbar({ currentPath, navigate }: NavbarProps) {
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, '#home')}
-          className="flex items-center gap-2 sm:gap-2.5 group cursor-pointer min-h-[44px] py-1"
+          className="flex items-center gap-2 sm:gap-2.5 group cursor-pointer min-h-[44px] py-0.5 shrink-0"
           data-cursor="pointer"
+          aria-label="D. Hari Prasath — Home"
         >
-          <div className="w-8 h-8 rounded-full bg-[#12110F] text-[#FFD84D] font-display font-extrabold flex items-center justify-center text-xs border border-[#12110F] group-hover:rotate-6 transition-transform shrink-0">
-            HP
-          </div>
-          <span className="font-display font-bold text-sm sm:text-base md:text-lg text-[#12110F] tracking-tight">
-            Hariprasath
+          <picture className="shrink-0">
+            <source type="image/webp" srcSet="/logo-mark.webp" />
+            <img
+              src="/logo-mark.png"
+              alt="DHP logo"
+              width={66}
+              height={36}
+              className="h-8 sm:h-9 w-auto object-contain group-hover:scale-105 group-hover:-rotate-2 transition-transform"
+            />
+          </picture>
+          <span className="font-display font-extrabold text-sm sm:text-base md:text-[17px] text-[#12110F] tracking-tight whitespace-nowrap hidden sm:inline">
+            D. Hari Prasath
           </span>
         </a>
 

@@ -34,7 +34,7 @@ export default function Hero({ navigate }: HeroProps) {
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
             </span>
             <span className="font-mono text-[11px] sm:text-xs font-bold text-[#12110F] leading-tight">
-              Open to internships, freelance & full-time roles
+              Open to work · Internships, freelance & full-time roles
             </span>
           </div>
 

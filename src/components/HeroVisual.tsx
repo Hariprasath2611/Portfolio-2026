@@ -80,7 +80,7 @@ export default function HeroVisual() {
         Node.js
       </div>
 
-      {/* 6. Sticky Note Card: "Now at Kotrelex (Intern)" */}
+      {/* 6. Sticky Note Card: "Open to Work" */}
       <div
         className="absolute -bottom-5 left-1 sm:-bottom-6 sm:left-4 z-20 bg-white border-2 border-[#12110F] shadow-[3px_3px_0px_#12110F] sm:shadow-[4px_4px_0px_#12110F] rounded-xl sm:rounded-2xl px-3 sm:px-4 py-2 sm:py-2.5 flex items-center gap-2 sm:gap-2.5 -rotate-2 sm:-rotate-3 select-none max-w-[90%]"
       >
@@ -88,7 +88,7 @@ export default function HeroVisual() {
         <div>
           <div className="font-mono text-[9px] sm:text-[10px] font-bold uppercase text-[#12110F]/60">Current Status</div>
           <div className="font-display font-extrabold text-xs sm:text-sm text-[#12110F]">
-            Now at Kotrelex <span className="font-normal text-[11px] sm:text-xs text-slate-500">(Intern)</span>
+            Open to Work <span className="font-normal text-[11px] sm:text-xs text-slate-500">(Ex-Kotrelex)</span>
           </div>
         </div>
       </div>

@@ -70,7 +70,7 @@ export default function ResumePage({ navigate }: ResumePageProps) {
               </div>
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-[#12110F] font-mono text-[11px] font-bold text-[#12110F] shadow-[1px_1px_0px_#12110F] mt-3">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                <span>Open to opportunities</span>
+                <span>Open to work</span>
               </div>
             </div>
 
@@ -299,12 +299,12 @@ export default function ResumePage({ navigate }: ResumePageProps) {
               <div className="mb-4">
                 <div className="flex flex-col sm:flex-row justify-between font-display font-bold text-xs sm:text-sm text-[#12110F]">
                   <span>Full Stack Developer Intern | Kotrelex</span>
-                  <span className="font-mono text-xs text-slate-600">July 2026 – Present</span>
+                  <span className="font-mono text-xs text-slate-600">July 2026 – Dec 2026</span>
                 </div>
                 <ul className="list-disc list-inside text-xs sm:text-sm font-sans text-slate-800 mt-1 space-y-1">
-                  <li>Develop and maintain full-stack features using React, Node.js and MongoDB.</li>
-                  <li>Collaborate with the team on frontend and backend tasks using Git and GitHub.</li>
-                  <li>Follow industry-standard development workflows in real-world projects.</li>
+                  <li>Developed and maintained full-stack features using React, Node.js and MongoDB.</li>
+                  <li>Collaborated with the team on frontend and backend tasks using Git and GitHub.</li>
+                  <li>Followed industry-standard development workflows in real-world projects.</li>
                 </ul>
               </div>
 

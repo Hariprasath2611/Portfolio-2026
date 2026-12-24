@@ -13,10 +13,10 @@ interface TimelineEvent {
 
 const TIMELINE_DATA: TimelineEvent[] = [
   {
-    date: 'July 2026 – Present',
+    date: 'July 2026 – Dec 2026',
     role: 'Full Stack Developer Intern',
     organization: 'Kotrelex',
-    desc: 'Develop and maintain production full-stack web features using React, Node.js, and MongoDB. Collaborate on frontend state management and backend endpoint logic with team code reviews.',
+    desc: 'Developed and maintained production full-stack web features using React, Node.js, and MongoDB. Collaborated on frontend state management and backend endpoint logic with team code reviews.',
     skills: ['React.js', 'Node.js', 'MongoDB', 'Git / GitHub', 'Team Collaboration'],
     bgColor: 'bg-[#BDF3D4]', // Mint
     icon: <Briefcase className="w-4 h-4 text-[#12110F]" />,

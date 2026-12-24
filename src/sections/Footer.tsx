@@ -10,11 +10,20 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono">
         {/* Left: Brand */}
         <div className="flex items-center gap-2.5 min-h-[44px]">
-          <div className="w-7 h-7 rounded-full bg-[#FFD84D] text-[#12110F] font-display font-extrabold flex items-center justify-center text-xs border border-[#12110F]">
-            HP
+          <div className="bg-[#F4F1EA] px-2 py-1 rounded-full border border-[#F4F1EA]/20 flex items-center justify-center shrink-0">
+            <picture>
+              <source type="image/webp" srcSet="/logo-mark.webp" />
+              <img
+                src="/logo-mark.png"
+                alt="DHP logo"
+                width={51}
+                height={28}
+                className="h-6 sm:h-7 w-auto object-contain"
+              />
+            </picture>
           </div>
           <span className="font-display font-bold text-sm text-white tracking-tight">
-            D Hariprasath
+            D. Hari Prasath
           </span>
         </div>
 
